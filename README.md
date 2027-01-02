@@ -2,7 +2,7 @@
 
 # 💃 Awesome Douyin Dance Prompts
 
-**AI 视频手势舞 · 变装 · 卡点舞蹈提示词合集**
+**AI 视频舞蹈 · 变装 · 卡点提示词合集**
 
 *固定机位 · 逐拍动作 · 卡点硬切 —— 复制就能生成，改个服装场景就是你的*
 
@@ -27,7 +27,7 @@
 
 ## 为什么收藏这个库
 
-抖音上跑得最好的 AI 视频，往往不是画面多精致，而是**动作卡得准、转场切得狠**：手势舞逐拍对齐重音、变装靠遮罩一帧切换、卡点舞蹈每个鼓点都有动作落点。诀窍全在提示词怎么写——机位怎么锁、动作怎么拆拍、转场怎么描述物理过程。
+抖音上跑得最好的 AI 视频，往往不是画面多精致，而是**动作卡得准、转场切得狠**：舞蹈逐拍对齐重音（手势舞、普通舞、群舞都算）、变装靠遮罩一帧切换、卡点每个鼓点都有动作落点。诀窍全在提示词怎么写——机位怎么锁、动作怎么拆拍、转场怎么描述物理过程。
 
 这个库收集**公开分享的完整提示词原文**，逐条核对原帖、标注作者与出处。不是灵感碎片，是能整段复制、换个服装和场景就能生成的成品提示词。
 
@@ -35,7 +35,7 @@
 
 ## ⭐ 精选推荐
 
-先看这五条，基本覆盖了手势舞提示词的几种打法：
+先看这五条，基本覆盖了舞蹈提示词的几种打法：
 
 1. **[白墙卡点手势舞（10s，真人实拍）](prompts/gesture-dance.md#白墙卡点手势舞10s真人实拍)** by [@li9292](https://x.com/li9292/status/2105706754474639671) — 手机固定支架的真实质感写满全篇：噪点、动态模糊、曝光漂移，0–10 秒逐拍卡点，眼神全程锁镜头。想生成「像真人自拍」的先抄它。
 2. **[珊瑚橙模特影棚舞蹈（10s，一镜到底）](prompts/gesture-dance.md#珊瑚橙模特影棚舞蹈10s一镜到底)** by [@7998l201](https://x.com/7998l201/status/2106227858750558701) — 作者标注的实际使用完整原文：12 个动作节拍逐段拆到 0.8 秒粒度，每个 pose 停顿清晰，影棚纯色背景最容易复刻。
@@ -55,7 +55,7 @@
 
 | 分类 | 内容 | 条数 |
 |---|---|---|
-| 🤲 [手势舞与卡点舞蹈](prompts/gesture-dance.md) | 固定机位、逐拍动作、卡点硬切 | 9 |
+| 💃 [舞蹈与卡点](prompts/gesture-dance.md) | 手势舞、普通舞、群舞；固定机位、逐拍动作、卡点硬切 | 9 |
 | 👗 变装 | 遮罩转场、卡点硬切 | 收集中 |
 | 🌆 日常氛围感 | 街拍、探店、生活流 | 收集中 |
 
@@ -81,7 +81,7 @@
 | 仓库 | 内容 |
 |---|---|
 | 🎬 [awesome-muse-video-prompts](https://github.com/Pixmori/awesome-muse-video-prompts) | 真人写实视频提示词（UGC、vlog、时尚、短剧） |
-| 💃 [awesome-douyin-dance-prompts](https://github.com/Pixmori/awesome-douyin-dance-prompts) | 手势舞、变装、卡点舞蹈提示词（本库） |
+| 💃 [awesome-douyin-dance-prompts](https://github.com/Pixmori/awesome-douyin-dance-prompts) | 舞蹈、变装、卡点提示词（本库） |
 | 👗 [awesome-ai-fashion-model-prompts](https://github.com/Pixmori/awesome-ai-fashion-model-prompts) | 平铺图 → 模特上身的时尚图片/视频提示词 |
 | 🛍️ [awesome-ugc-ad-prompts](https://github.com/Pixmori/awesome-ugc-ad-prompts) | 自拍式 AI UGC 产品广告提示词 |
 | 🧰 [awesome-chinese-video-tools](https://github.com/Pixmori/awesome-chinese-video-tools) | 中文平台视频解析/下载工具、API 与 MCP |
